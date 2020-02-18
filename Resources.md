@@ -1,0 +1,3 @@
+- [ESP Format](https://www.mwmythicmods.com/tutorials/MorrowindESPFormat.html)
+- [BSA Format](https://en.uesp.net/wiki/Tes3Mod:BSA_File_Format)
+- [ESM Format](https://www.mwmythicmods.com/argent/tech/es_format.html)
